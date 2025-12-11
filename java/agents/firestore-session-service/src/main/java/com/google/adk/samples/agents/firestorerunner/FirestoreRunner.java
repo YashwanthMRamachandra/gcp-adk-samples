@@ -104,11 +104,10 @@ public final class FirestoreRunner {
                     logger.warning( "Error closing Firestore client.");
                 }
             }
-            System.exit(0);
         } 
 
         logger.info("FirestoreRunner finished execution.");
-
+        System.exit(0);
     }
 
     /** Mock tool implementation */
@@ -123,7 +122,7 @@ public final class FirestoreRunner {
     
     /**
      * Initialize the agent with tools and configuration.
-     * @return
+     * @return An initialized {@link BaseAgent}.
      */
      protected static  BaseAgent initAgent(String agentName) {
         return LlmAgent.builder()
